@@ -1,0 +1,21 @@
+import java.io.*;
+
+public class L4SampleP4 {
+    public static void main(String[] args) throws IOException{
+        System.out.println("科目1~5の点数を入力してください");
+        BufferedReader br=new BufferedReader(new InputStreamReader(System.in));
+        String str1=br.readLine();
+        String str2=br.readLine();
+        String str3=br.readLine();
+        String str4=br.readLine();
+        String str5=br.readLine();
+        int num1=Integer.parseInt(str1);
+        int num2=Integer.parseInt(str2);
+        int num3=Integer.parseInt(str3);
+        int num4=Integer.parseInt(str4);
+        int num5=Integer.parseInt(str5);
+        int sum=num1+num2+num3+num4+num5;
+        System.out.println("５科目の合計点は" + sum + "です。");
+        System.out.println("５科目の平均点は" + (sum/5.0) + "です。");
+    }
+}
